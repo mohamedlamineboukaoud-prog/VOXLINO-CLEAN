@@ -1,25 +1,17 @@
 {
   "expo": {
-    "name": "voxlino",
-    "slug": "snack-a83238f6-a53b-47a1-ab4e-f73910de1976",
+    "name": "VOXLINO",
+    "slug": "voxlino",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
-    "ios": {
-      "supportsTablet": true
-    },
+    "icon": "./icon.png",
+    "userInterfaceStyle": "automatic",
     "android": {
+      "package": "com.laboka.voxlino",
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
+        "foregroundImage": "./icon.png",
+        "backgroundColor": "#000000"
       }
-    },
-    "web": {
-      "favicon": "./assets/favicon.png"
-    },
-    "description": "Apk"
+    }
   }
 }
