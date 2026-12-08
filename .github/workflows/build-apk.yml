@@ -26,7 +26,7 @@ jobs:
           java-version: 17
 
       - name: Install dependencies
-        run: npm install && npx expo install --fix
+        run: npm install expo@~52.0.0 && npx expo install --fix
 
       - name: Prebuild Android project
         run: npx expo prebuild --platform android --non-interactive
